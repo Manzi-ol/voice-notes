@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "manzi-voice-notes"
+version = "0.1.0"
+description = "Project #53 - Manzi's 100 GitHub Projects Roadmap"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Manzi Olivier", email = "manzi.dior@gmail.com" }]
+keywords = ["cli", "python", "manzi-olivier"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Environment :: Console",
+  "Operating System :: OS Independent",
+]
+dependencies = []
+
+[project.scripts]
+voice-notes = "voice_notes:main"
+
+[project.urls]
+Homepage = "https://github.com/Manzi-ol/voice-notes"
+Releases = "https://github.com/Manzi-ol/voice-notes/releases"
+
+[tool.setuptools]
+py-modules = ["voice_notes"]
